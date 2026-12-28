@@ -9,10 +9,8 @@ $execute if entity @s[tag=cosmicsnake.tail] \
     as @e[type=minecraft:ghast,tag=cosmicsnake.head_hitbox,tag=!cosmicsnake.cant_move_back,nbt={data:{snake_ID:$(snake_ID)}},distance=..256,limit=1] at @s \
         run return run function cosmicsnake:boss/head/move_back_check with entity @s data
 
-# if tail and can't move the head back stop and also rotate toward previous segment cause why not + estectic
-$execute if entity @s[tag=cosmicsnake.tail] run return run execute on passengers if entity @s[type=minecraft:item_display,tag=cosmicsnake.segment] \
-    facing entity @e[type=minecraft:ghast,tag=cosmicsnake.entity,nbt={data:{snake_ID:$(snake_ID),segment_ID:$(previous_segment_ID)}},distance=..8,limit=1] feet \
-        run rotate @s ~ ~
+# if tail and can't move the head back stop
+execute if entity @s[tag=cosmicsnake.tail] run return 0
 
 # increment segment tick counter
 function cosmicsnake:boss/segment/increase_max_segment_tick with entity @s data

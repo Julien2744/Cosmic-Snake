@@ -1,5 +1,5 @@
 ## ------ Cosmic Snake Datapack ------ ##
-# Minecraft version: 26.3
+# Minecraft version: 26.3 - 26.4.1
 # datapack version: beta-1.0.0
 # resourcepack version: v1.0
 # 
