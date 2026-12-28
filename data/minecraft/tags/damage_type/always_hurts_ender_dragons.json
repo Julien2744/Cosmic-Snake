@@ -1,0 +1,11 @@
+{
+    "replace": false,
+    "values": [
+        "cosmicsnake:cosmic_shot",
+        "cosmicsnake:cosmicsnake_bite",
+        "cosmicsnake:desintegrated",
+        "cosmicsnake:meteor",
+        "cosmicsnake:pointblank_shot",
+        "cosmicsnake:segment_contact"
+    ]
+}
