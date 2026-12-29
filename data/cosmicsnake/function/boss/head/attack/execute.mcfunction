@@ -29,8 +29,8 @@ execute if score @s cosmicsnake.attack_ID matches 5 run return run function cosm
 # mean_pointblank_shot
 execute if score @s cosmicsnake.attack_ID matches 6 run return run function aj:cosmicsnake_head/animations/mean_pointblank_shot/play
 
-# ender_mines
-execute if score @s cosmicsnake.attack_ID matches 7 run return run function aj:cosmicsnake_head/animations/ender_mines/play
+# ...
+#execute if score @s cosmicsnake.attack_ID matches 7 run return run function aj:cosmicsnake_head/animations/.../play
 
 # second phase
 execute if score @s cosmicsnake.attack_ID matches 8 run return run function aj:cosmicsnake_head/animations/second_phase/play

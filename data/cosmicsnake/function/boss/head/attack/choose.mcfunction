@@ -8,10 +8,8 @@ execute if score @s cosmicsnake.health_pour matches ..50 \
     unless entity @s[tag=cosmicsnake.half_bonus_given] \
         run return run function cosmicsnake:boss/head/attack/execute {ID:8,duration:90}
 
-# ender_mines
-execute unless entity @e[type=minecraft:item_display,tag=cosmicsnake.ender_mine,distance=..82,limit=1] \
-    if block ~ ~ ~ #air \
-    if score @s cosmicsnake.health_pour matches ..65 \
+# ...
+#execute if score @s cosmicsnake.health_pour matches ..65 \
     if predicate cosmicsnake:random/5 \
         run return run function cosmicsnake:boss/head/attack/execute {ID:7,duration:90}
 
