@@ -26,3 +26,6 @@ execute store result score @s cosmicsnake.health on vehicle run attribute @s min
 
 # set global score max hp
 execute store result score #cosmicsnake.global cosmicsnake.boss_max_health on vehicle run attribute @s minecraft:max_health get
+
+# set head varaint
+function cosmicsnake:boss/head/check_loader
